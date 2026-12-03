@@ -1,8 +1,8 @@
-version: 1.7.2
+version: 1.8.0
 files:
-  - url: Offside-POS-Setup-1.7.2.exe
-    sha512: NVbuXB73Bp8N7rv97GTeKGhkHS5Xu7/PzQwCOP4WAVfKDD79F859QSSYVjv89RC9a1lHupoRkZzrYaPnGh9m9Q==
-    size: 81648841
-path: Offside-POS-Setup-1.7.2.exe
-sha512: NVbuXB73Bp8N7rv97GTeKGhkHS5Xu7/PzQwCOP4WAVfKDD79F859QSSYVjv89RC9a1lHupoRkZzrYaPnGh9m9Q==
-releaseDate: '2026-12-03T20:23:28.909Z'
+  - url: Offside-POS-Setup-1.8.0.exe
+    sha512: GPO0hewq0WkLnq6PvsfPYsa3i1aXGGqCv0InNjab6cTj97KBVz2IhnQ7DeFfpFfnWzF5bl/5Wi7aDS/k3+znwA==
+    size: 81811339
+path: Offside-POS-Setup-1.8.0.exe
+sha512: GPO0hewq0WkLnq6PvsfPYsa3i1aXGGqCv0InNjab6cTj97KBVz2IhnQ7DeFfpFfnWzF5bl/5Wi7aDS/k3+znwA==
+releaseDate: '2026-12-03T22:29:16.247Z'
